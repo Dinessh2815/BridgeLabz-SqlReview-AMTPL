@@ -1,0 +1,1 @@
+EXEC SendingMoney 1, 2, 2000;
